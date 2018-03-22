@@ -2,8 +2,8 @@
 ###  	1.Rotem Cohen - male 28 years old
 ###	2.Esty Sicsu - female 24 years old
 ###	3.Miriam Sade - female - 22 years old
-###	4.Michal Ben-Mlaca - 25 years old
-###	5.Yaki Martin - 26 years old
+###	4.Michal Ben-Mlaca - female 25 years old
+###	5.Yaki Martin - male 26 years old
 # Team difference:
 ###	Our team is component from 3 girls and 2 mens, 
 ###	religions and not religions, with different points of view.
