@@ -1,4 +1,4 @@
-.# Members:
+# Members:
 ###  	1.Rotem Cohen - male 28 years old
 ###	2.Esty Sicsu - female 24 years old
 ###	3.Miriam Sade - female - 22 years old
