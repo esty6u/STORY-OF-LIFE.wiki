@@ -1,6 +1,5 @@
 # Members:
-### [![](https://avatars2.githubusercontent.com/u/37346449?s=400&u=a965c0e4175b45dc906953856ef2ebe791da669a&v=4)](https://github.com/RotemC1990)
-### [![](https://avatars3.githubusercontent.com/u/37264671?s=400&v=4)](https://github.com/esty6u)
+`<b><a href="https://github.com/RotemC1990"><img src="https://avatars2.githubusercontent.com/u/37346449?s=400&u=a965c0e4175b45dc906953856ef2ebe791da669a&v=4" width="130" height="130"></a> <a href="https://github.com/esty6u"><img src="https://avatars3.githubusercontent.com/u/37264671?s=400&v=4" width="130" height="130"></a> <a href="https://github.com/miriamsade11"><img src="https://avatars1.githubusercontent.com/u/37296653?s=400&v=4" width="130" height="130"></a> <a href="https://github.com/michalbn"><img src="https://avatars0.githubusercontent.com/u/37307212?s=400&v=4" width="130" height="130"></a> <a href="https://github.com/yakimartin"><img src="https://avatars2.githubusercontent.com/u/37346055?s=400&v=4" width="130" height="130"></a></b>
 
 # About Members:
 ###  	1.Rotem Cohen - Male 28 years old
