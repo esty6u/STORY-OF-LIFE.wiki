@@ -1,4 +1,4 @@
-[esty](https://github.com/esty6u)
+![https://avatars3.githubusercontent.com/u/37264671?s=400&v=4](esty)
 # Members:
 ###  	1.Rotem Cohen - male 28 years old
 ###	2.Esty Sicsu - female 24 years old
