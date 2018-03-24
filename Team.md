@@ -1,5 +1,5 @@
 # Members:
-###  	1.Rotem Cohen - male 28 years old
+###  	1.[Rotem Cohen](https://github.com/RotemC1990)
 ###	2.Esty Sicsu - female 24 years old
 ###	3.Miriam Sade - female - 22 years old
 ###	4.Michal Ben-Mlaca - female 25 years old
