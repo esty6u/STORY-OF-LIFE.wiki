@@ -1,1 +1,2 @@
-[https://uploadfiles.io/2wmav](אב טיפוס)
+[https://uploadfiles.io/2wmav]
+(אב טיפוס)
