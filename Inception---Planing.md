@@ -26,10 +26,6 @@ Web app, that will contained:
 | Project too complex| low |choosing a proper future-proof plan for the project|
 | Lack of knowledge| Medium |we research and study, request help when needed|
 
-   - one on the team is sick - the others team members will work extra time to compensate the sick team member.
-   - hard to make a meeting with the managment - the both side will need to come one towards the other.
-   - hard to make a team meeting - our team will decided on 2 weekly days for meeting.
-
 ## Tools
 The application will build on angular language using the Visual studio code.
 
