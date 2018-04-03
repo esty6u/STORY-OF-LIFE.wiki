@@ -1,3 +1,4 @@
+Waterfall model:
 https://en.wikipedia.org/wiki/Waterfall_model
 1. Web app, that will contained a signture of the parrents, connected to database base on angular.
 2. Metting with the stakeholders, arrive to Rehuven classes, plan of the project,
