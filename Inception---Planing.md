@@ -38,5 +38,5 @@ We will share the application with github.
 ## Coding Conventions
 We will use oop coding style like in java.
 
-## Diagram
+## Main idea - Diagram:
 ![USE CASE](https://i.imgur.com/MOBGSNc.jpg)
