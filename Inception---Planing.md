@@ -29,6 +29,7 @@ We will distribution the application with firebase.
 We will share the application with github.
 
 ## Coding Conventions
-7. We will use oop coding style like in java.
+We will use oop coding style like in java.
 
+## Diagram
 ![USE CASE](https://i.imgur.com/MOBGSNc.jpg)
