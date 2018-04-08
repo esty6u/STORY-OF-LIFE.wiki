@@ -1,8 +1,6 @@
- קישור לאב טיפוס ניתן למצוא 
-[כאן](https://github.com/esty6u/STORY-OF-LIFE/blob/master/--1.xlsx) 
+## SRS- Software Requirements Specification
 
-לא נפגשנו עם הנציג מאורט עקב ביטול של הדקה האחרונה מצד נציגם. 
+Our SRS document is handled as an external document and is managed [in the repository.](https://github.com/esty6u/STORY-OF-LIFE/blob/master/SRS.docx)
 
-אם יהיה צורך נתקן את אב הטיפוס לאחר הפגישה איתם 
+link to our Prototype : [perss here](https://github.com/esty6u/STORY-OF-LIFE/blob/master/--1.xlsx)
 
-קישור להורדה עבור המסמך ניתן למצוא [כאן](https://github.com/esty6u/STORY-OF-LIFE/blob/master/SRS.docx) 
