@@ -1,6 +1,6 @@
 ## SRS- Software Requirements Specification
 
-Our SRS document is handled as an external document and is managed [in the repository.](https://github.com/esty6u/STORY-OF-LIFE/blob/master/SRS.docx)
+Our SRS document is handled as an external document and is managed [in the repository.]()
 
 link to our Prototype : [perss here](https://github.com/esty6u/STORY-OF-LIFE/blob/master/--1.xlsx)
 
