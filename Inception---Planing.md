@@ -39,4 +39,4 @@ We will share the application with github.
 We will use oop coding style like in java.
 
 ## Main idea - Diagram:
-![USE CASE](https://github.com/esty6u/STORY-OF-LIFE/blob/master/classDiagram.pdf)
+[classDiagram](https://github.com/esty6u/STORY-OF-LIFE/blob/master/classDiagram.pdf)
