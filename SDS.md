@@ -34,14 +34,13 @@ This document will provide several views of distribution departments – buildin
 - [SRS](https://github.com/esty6u/STORY-OF-LIFE/wiki/SRS)
 - [SDS Review Summary](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS-Review-Summary)
 ## UML Modeling
-(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
-
-## Deployment Diagrams:
+### Deployment Diagrams:
 ![deployment diagram](https://i.imgur.com/oMhTDCG.jpg)
 
-## Product Distribution
+### Product Distribution
 for the product distribution we use [FireBase](https://firebase.google.com/)
-# CRC Cards & Class Diagrams
+
+### CRC Cards & Class Diagrams
 
 ## USER
 |Responsibilities|Collaborators|
