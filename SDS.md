@@ -39,10 +39,8 @@ This document will provide several views of distribution departments – buildin
 ## Deployment Diagrams
 ## Product Distribution
 for the product distribution we use [FireBase](https://firebase.google.com/)
-## CRC Cards & Class Diagrams
-
-# CRC Cards:
-
+# CRC Cards & Class Diagrams
+## CRC Cards:
 ## USER
 |Responsibilities|Collaborators|
 |---|---|
@@ -94,6 +92,8 @@ for the product distribution we use [FireBase](https://firebase.google.com/)
 |create user|student/parent/teacher|
 |add/delete course |teacher|
 |reset password|student/parent/teacher|
+
+## Class Diagrams
 
 
 ## Behaviour : Sequence and/or State Diagrams
