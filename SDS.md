@@ -46,6 +46,8 @@ for the product distribution we use [FireBase](https://firebase.google.com/)
 2. When the device is connected the data base synchronizes the local data changes in real time.
 ## Non-functional Requirements
 ## Security
+User authentication system will be on the application to prevent unknown person enter, including the Firebase security system that should keep the data safe.
+
 ## Wireframes
 
 ## Risk Management
