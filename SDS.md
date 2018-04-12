@@ -1,6 +1,15 @@
 ## SDS - Software Design Specification
 
 ## Introduction Document Goals
+### Main Goals
+- Preparation for clear implementation code.
+- Assistance in division of implementation tasks between the team members.
+- Assistance in analysis of the designs' correctness.
+- Avoid coding cumbersome.
+- Planning the system behavior to be organized and efficient.
+- Emphasis on developments advised to be of thought preceding the implementation.
+
+
 ## Main Product Features & Capabilities
 ## Related Documentation
 - Risk Management
