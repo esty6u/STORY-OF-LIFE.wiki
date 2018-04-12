@@ -94,9 +94,12 @@ for the product distribution we use [FireBase](https://firebase.google.com/)
 |reset password|student/parent/teacher|
 
 ## Class Diagram:
-
+![class diagram](https://pdf2jpg.net/files/594833fd1db1b254f8dc9bf2634d462d2d61123e/Document-page-001.jpg)
 
 ## Behaviour : Sequence and/or State Diagrams
+
+
+
 ## Persistence
 1. The application's data and the information about the students will be stored in a database placed at the organization’s server firebases.
 2. When the device is connected the data base synchronizes the local data changes in real time.
