@@ -10,9 +10,8 @@
 - Emphasis on developments advised to be of thought preceding the implementation.
 
 ## Introduction Document Goals
-This document specifies the formats in which we manage the system architecture.
-In this document we will describe the structure of the various classes in our project. We intend to capture the significant architectural and design decisions in our project.
-
+This document specifies the formats in which we manage the software architecture and design of our project. The purpose of this document is to organize the system diagrams and describe the structure of the various classes interfaces.
+This document will provide several views – system design to facilitate communication..
 
 ## Main Product Features & Capabilities
 ## Related Documentation
