@@ -19,16 +19,13 @@ This document will provide several views of distribution departments – buildin
 |1|Registering teachers to the system|Registration teachers to the application When it's goes online and addit new teachers each year to the DB. The registration will be done by the administrator| Critical|
 |2|Registering students and parents to the system|when the student registering to the school the system manager will insert him and his parent to the system (to the DB). The registration will be done by the administrator| Critical|
 |3|Forgot Password|The administrator will change the password of the user In case it was forgotten| Critical|
-|4||||
+|4|Logout from the site|the user will want to log out for better security of his account (like login from public computers)|Medium|
 |5||||
 |6||||
 |7||||
-|8||||
+|8|Distribution|distribute by firebase console|Critical|
 |9||||
 |10||||
-
-
-
 
 ## Related Documentation
 - Risk Management
