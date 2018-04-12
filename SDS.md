@@ -10,6 +10,8 @@
 - Emphasis on developments advised to be of thought preceding the implementation.
 
 ## Introduction Document Goals
+This document specifies the formats in which we manage the system architecture.
+The purpose of this document is to organize the system diagrams, working on the charts assists in planning the various system components, interfaces and relations between them. We intend to capture the significant architectural and design decisions in our project.
 
 
 ## Main Product Features & Capabilities
