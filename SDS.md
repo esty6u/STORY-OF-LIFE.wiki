@@ -104,6 +104,13 @@ for the product distribution we use [FireBase](https://firebase.google.com/)
 1. The application's data and the information about the students will be stored in a database placed at the organization’s server firebases.
 2. When the device is connected the data base synchronizes the local data changes in real time.
 ## Non-functional Requirements
+1.	Maintainability - The customer is given the ability to change the product according to his requirements.
+2.	Easy to use API and force using minimal set of clicks for every action.
+3.	Security - The information stored in the database will be kept confidential and will not be exposed out. Only authorized users, the administrator and the code writers, are the ones who can be exposed to this information.
+4.	The application view should be good looking and attractive for the users.
+5.	Personal messages will be removed only by an authorized user.
+6.	Public messages will be removed only by the administrator.
+
 ## Security
 User authentication system will be on the application to prevent unknown person enter, including the Firebase security system that should keep the data safe.
 
