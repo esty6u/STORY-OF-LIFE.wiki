@@ -4,7 +4,7 @@
 ## Main Product Features & Capabilities
 ## Related Documentation
 - Risk Management
-- user manual (https://github.com/esty6u/STORY-OF-LIFE/wiki/User-Manual)
+- [user manual](https://github.com/esty6u/STORY-OF-LIFE/wiki/User-Manual)
 - sds
 - SDS Review Summary
 ## UML Modeling
