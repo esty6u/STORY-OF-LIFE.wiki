@@ -35,7 +35,8 @@ This document will provide several views of distribution departments – buildin
 - [SDS Review Summary](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS-Review-Summary)
 ## UML Modeling
 ### Deployment Diagrams:
-![deployment diagram](https://i.imgur.com/oMhTDCG.jpg)
+`<b><a href="https://i.imgur.com/oMhTDCG.jpg"><img src="https://i.imgur.com/oMhTDCG.jpg" width="1000" height="400"></a></b>
+
 
 ### CRC Cards & Class Diagrams
 
@@ -92,12 +93,10 @@ This document will provide several views of distribution departments – buildin
 |reset password|student/parent/teacher|
 
 ### Class Diagram:
-![class diagram](https://i.imgur.com/stTQVz2.jpg)
-[for bigger picture press here](https://i.imgur.com/stTQVz2.jpg)
+`<b><a href="https://i.imgur.com/stTQVz2.jpg"><img src="https://i.imgur.com/stTQVz2.jpg" width="1000" height="700"></a></b>
 
 ### Behaviour : Sequence and/or State Diagrams
-[![statechart diagram](https://i.imgur.com/A40BUur.jpg)(https://i.imgur.com/A40BUur.jpg)]
-[for bigger picture press here](https://i.imgur.com/A40BUur.jpg)
+`<b><a href="https://i.imgur.com/A40BUur.jpg"><img src="https://i.imgur.com/A40BUur.jpg" width="900" height="700"></a></b>
 
 ## Product Distribution
 for the product distribution we use [FireBase](https://firebase.google.com/)
