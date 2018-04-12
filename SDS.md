@@ -96,7 +96,7 @@ This document will provide several views of distribution departments – buildin
 [for bigger picture press here](https://i.imgur.com/stTQVz2.jpg)
 
 ### Behaviour : Sequence and/or State Diagrams
-![statechart diagram](https://i.imgur.com/A40BUur.jpg)
+[![statechart diagram](https://i.imgur.com/A40BUur.jpg)(https://i.imgur.com/A40BUur.jpg)]
 [for bigger picture press here](https://i.imgur.com/A40BUur.jpg)
 
 ## Product Distribution
