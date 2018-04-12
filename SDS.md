@@ -29,7 +29,7 @@ This document will provide several views of distribution departments – buildin
 
 
 ## Related Documentation
-- Risk Management
+- [Risk Management](https://github.com/esty6u/STORY-OF-LIFE/wiki/Risk-Management)
 - [user manual](https://github.com/esty6u/STORY-OF-LIFE/wiki/User-Manual)
 - sds
 - SDS Review Summary
@@ -51,3 +51,4 @@ User authentication system will be on the application to prevent unknown person 
 ## Wireframes
 
 ## Risk Management
+[Click here](https://github.com/esty6u/STORY-OF-LIFE/wiki/Risk-Management)
