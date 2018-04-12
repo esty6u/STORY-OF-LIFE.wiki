@@ -98,6 +98,8 @@ for the product distribution we use [FireBase](https://firebase.google.com/)
 [for bigger picture press here](https://i.imgur.com/stTQVz2.jpg)
 
 ## Behaviour : Sequence and/or State Diagrams
+![statechart diagram](https://i.imgur.com/A40BUur.jpg)
+[for bigger picture press here](https://i.imgur.com/A40BUur.jpg)
 
 
 
