@@ -31,6 +31,8 @@ This document will provide several views of distribution departments – buildin
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
 ## Deployment Diagrams
+## Product Distribution
+for the product distribution we use [FireBase](https://firebase.google.com/)
 ## CRC Cards & Class Diagrams
 ## Behaviour : Sequence and/or State Diagrams
 ## Persistence
