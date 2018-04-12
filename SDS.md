@@ -37,9 +37,6 @@ This document will provide several views of distribution departments – buildin
 ### Deployment Diagrams:
 ![deployment diagram](https://i.imgur.com/oMhTDCG.jpg)
 
-### Product Distribution
-for the product distribution we use [FireBase](https://firebase.google.com/)
-
 ### CRC Cards & Class Diagrams
 
 ## USER
@@ -94,15 +91,16 @@ for the product distribution we use [FireBase](https://firebase.google.com/)
 |add/delete course |teacher|
 |reset password|student/parent/teacher|
 
-## Class Diagram:
+### Class Diagram:
 ![class diagram](https://i.imgur.com/stTQVz2.jpg)
 [for bigger picture press here](https://i.imgur.com/stTQVz2.jpg)
 
-## Behaviour : Sequence and/or State Diagrams
+### Behaviour : Sequence and/or State Diagrams
 ![statechart diagram](https://i.imgur.com/A40BUur.jpg)
 [for bigger picture press here](https://i.imgur.com/A40BUur.jpg)
 
-
+## Product Distribution
+for the product distribution we use [FireBase](https://firebase.google.com/)
 
 ## Persistence
 1. The application's data and the information about the students will be stored in a database placed at the organization’s server firebases.
