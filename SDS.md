@@ -14,6 +14,9 @@ This document specifies the formats in which we manage the software architecture
 This document will provide several views of distribution departments – building the relations between the departments as simple as possible. Connections between the different layer- database, logic, users.
 
 ## Main Product Features & Capabilities
+|Capability|Description|Risk level|
+
+
 ## Related Documentation
 - Risk Management
 - [user manual](https://github.com/esty6u/STORY-OF-LIFE/wiki/User-Manual)
