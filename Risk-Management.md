@@ -10,6 +10,6 @@
 | 08 | Database fall | High|Medium| in the class we will learn how to restore it |
 | 09 | Unreachable Internet | Medium|low| when there isn't a connection to the Internet the application will alert on it and will not enter |
 | 10 | A student were inserted twice to the DB | low |low| The system manager can delete students that were inserted twice |
-| 11 | student doest insert a survey | High || the teacher will see and inform him (optional : the application will remind him) |
+| 11 | student doest insert a survey | High |Medium|| the teacher will see and inform him (optional : the application will remind him) |
 | 12 | teacher replace | Medium |low| The system manager will remove the teacher user |
 | 13 | system manager replace | High|low| The system manager will make a new system manager and the new one will remove the system manager we want to replace |
