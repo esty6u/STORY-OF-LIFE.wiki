@@ -15,6 +15,7 @@ This document will provide several views of distribution departments – buildin
 
 ## Main Product Features & Capabilities
 |Capability|Description|Risk level|
+|---|---|---|
 
 
 ## Related Documentation
