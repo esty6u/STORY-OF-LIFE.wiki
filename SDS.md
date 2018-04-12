@@ -14,12 +14,20 @@ This document specifies the formats in which we manage the software architecture
 This document will provide several views of distribution departments – building the relations between the departments as simple as possible. Connections between the different layer- database, logic, users.
 
 ## Main Product Features & Capabilities
-|Capability|Capability Description|Risk level|
-|---|---|---|
-|Registering teachers  to the system|when the student registering to the school the system manager will insert him to the system (to the DB)| Critical|
-|Registering into the system|when the student registering to the school the system manager will insert him to the system (to the DB)| Critical|
+||Capability|Capability Description|Risk level|
+|---|---|---|---|
+|1|Registering teachers to the system|Registration teachers to the application When it's goes online and addit new teachers each year to the DB. The registration will be done by the administrator| Critical|
+|2|Registering students and parents to the system|when the student registering to the school the system manager will insert him and his parent to the system (to the DB). The registration will be done by the administrator| Critical|
+|3|Forgot Password|The administrator will change the password of the user In case it was forgotten| Critical|
+|4||||
+|5||||
+|6||||
+|7||||
+|8||||
+|9||||
+|10||||
 
-| Fill Report| the student  | |
+
 
 
 ## Related Documentation
