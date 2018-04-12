@@ -11,7 +11,7 @@
 
 ## Introduction Document Goals
 This document specifies the formats in which we manage the software architecture and design of our project. The purpose of this document is to organize the system diagrams and describe the structure of the various classes interfaces.
-This document will provide several views – system design to facilitate communication..
+This document will provide several views of distribution departments – building the relations between the departments as simple as possible. Connections between the different layer- database, logic, users.
 
 ## Main Product Features & Capabilities
 ## Related Documentation
