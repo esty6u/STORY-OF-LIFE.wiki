@@ -21,7 +21,7 @@ This document will provide several views of distribution departments – buildin
 |3|Forgot Password|The administrator will change the password of the user In case it was forgotten| Critical|
 |4|Logout from the site|the user will want to log out for better security of his account (like login from public computers)|Medium|
 |5||||
-|6||||
+|6|Generate schedule| The teacher will create a customized time schedule according to the student's requirements|High|
 |7||||
 |8|Distribution|distribute by firebase console|Critical|
 |9||||
