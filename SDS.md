@@ -50,5 +50,3 @@ User authentication system will be on the application to prevent unknown person 
 
 ## Wireframes
 
-## Risk Management
-[Click here](https://github.com/esty6u/STORY-OF-LIFE/wiki/Risk-Management)
