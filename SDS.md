@@ -37,12 +37,12 @@ This document will provide several views of distribution departments – buildin
 | 05 | Customer will change his requirements| Medium |We will meet with the customer several times and verify the requirements|
 | 06 | Project too complex| low |choosing a proper future-proof plan for the project|
 | 07 | Lack of knowledge| Medium |we research and study, request help when needed|
-| 08 | Database fall | low | in the class we will learn how to restore it |
-| 09 | Unreachable Internet | low | when there isn't a connection to the Internet the application will alert on it and will not enter |
-| 10 | A student were inserted twice to the DB | Medium | The system manager can delete students that were inserted twice |
+| 08 | Database fall | High| in the class we will learn how to restore it |
+| 09 | Unreachable Internet | Medium| when there isn't a connection to the Internet the application will alert on it and will not enter |
+| 10 | A student were inserted twice to the DB | low | The system manager can delete students that were inserted twice |
 | 11 | student doest insert a survey | High | the teacher will see and inform him (optional : the application will remind him) |
 | 12 | teacher replace | Medium | The system manager will remove the teacher user |
-| 13 | system manager replace | low | The system manager will make a new system manager and the new one will remove the system manager we want to replace |
+| 13 | system manager replace | High| The system manager will make a new system manager and the new one will remove the system manager we want to replace |
 
 ## Related Documentation
 - Risk Management
