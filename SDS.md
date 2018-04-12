@@ -20,9 +20,9 @@ This document will provide several views of distribution departments – buildin
 |2|Registering students and parents to the system|when the student registering to the school the system manager will insert him and his parent to the system (to the DB). The registration will be done by the administrator| Critical|
 |3|Forgot Password|The administrator will change the password of the user In case it was forgotten| Critical|
 |4|Logout from the site|the user will want to log out for better security of his account (like login from public computers)|Medium|
-|5||||
+|5|Select courses|The student will choose the courses he wishes to study according to the list of courses|High|
 |6|Generate schedule| The teacher will create a customized time schedule according to the student's requirements|High|
-|7||||
+|7|Fill Report| At the end of each third, the student will fill Report that gives the teacher an opinion on the experiences that the student has eve||
 |8|Distribution|distribute by firebase console|Critical|
 |9||||
 |10||||
