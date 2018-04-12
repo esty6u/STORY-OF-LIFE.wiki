@@ -40,6 +40,9 @@ This document will provide several views of distribution departments – buildin
 ## Product Distribution
 for the product distribution we use [FireBase](https://firebase.google.com/)
 ## CRC Cards & Class Diagrams
+
+# CRC Cards:
+
 ## USER
 |Responsibilities|Collaborators|
 |---|---|
