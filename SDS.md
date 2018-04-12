@@ -94,7 +94,7 @@ for the product distribution we use [FireBase](https://firebase.google.com/)
 |reset password|student/parent/teacher|
 
 ## Class Diagram:
-![class diagram](https://pdf2jpg.net/files/594833fd1db1b254f8dc9bf2634d462d2d61123e/Document-page-001.jpg)
+![class diagram](https://i.imgur.com/stTQVz2.jpg)
 
 ## Behaviour : Sequence and/or State Diagrams
 
