@@ -95,6 +95,7 @@ for the product distribution we use [FireBase](https://firebase.google.com/)
 
 ## Class Diagram:
 ![class diagram](https://i.imgur.com/stTQVz2.jpg)
+[for bigger picture press here](https://i.imgur.com/stTQVz2.jpg)
 
 ## Behaviour : Sequence and/or State Diagrams
 
