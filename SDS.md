@@ -32,7 +32,7 @@ This document will provide several views of distribution departments – buildin
 - [Risk Management](https://github.com/esty6u/STORY-OF-LIFE/wiki/Risk-Management)
 - [user manual](https://github.com/esty6u/STORY-OF-LIFE/wiki/User-Manual)
 - sds
-- SDS Review Summary
+- [SDS Review Summary](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS-Review-Summary)
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
