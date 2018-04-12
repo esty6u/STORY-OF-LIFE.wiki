@@ -41,6 +41,8 @@ for the product distribution we use [FireBase](https://firebase.google.com/)
 ## CRC Cards & Class Diagrams
 ## Behaviour : Sequence and/or State Diagrams
 ## Persistence
+1. The application's data and the information about the students will be stored in a database placed at the organization’s server firebases.
+2. When the device is connected the data base synchronizes the local data changes in real time.
 ## Non-functional Requirements
 ## Security
 ## Initial Test Plan (optional)
