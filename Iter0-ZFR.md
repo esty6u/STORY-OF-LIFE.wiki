@@ -78,5 +78,7 @@ This type of user has the largest number in our system. The number of users will
 * angular
 
 ## Next Iteration Planning
-/////
+###Iteration 1:
+In this iteration, we will start building the system's main page, which is the user's login page to the system. We will start building the main screen of the application after connecting each of our types of users: home page for administrator /teacher /parent /student.
+
 The first iteration planning can be found [here](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter1)
