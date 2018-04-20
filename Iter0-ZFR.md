@@ -61,7 +61,7 @@ Each meeting summary and reviews can be found in the respective iteration docume
 ### Retrospective
 Retrospective information will be relevant from the first iteration forward.
 
-## prototype
+## Prototype
 
 ## Process, Methods & Tools
 * Visual Studio Code
