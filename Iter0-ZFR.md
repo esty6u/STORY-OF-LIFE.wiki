@@ -47,6 +47,14 @@ In this iteration we begin to build the infrastructure of our application develo
 * [Developer manual](https://github.com/esty6u/STORY-OF-LIFE/wiki/Development-Manual)
 
 ## Task Management
+### Issues and boards
+The current tasks, and their matching iterations and priority can be found in the [issues page]()
+
+The main project Kanban board can be found [here]()
+
+### Total Estimation
+Each iteration estimation is set in [each milestone]()
+
 ## Documentation
 ## prototype:
 ## Documentation of Relevant links
