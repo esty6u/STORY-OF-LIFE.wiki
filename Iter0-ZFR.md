@@ -50,7 +50,7 @@ In this iteration we begin to build the infrastructure of our application develo
 ### Issues and boards
 The current tasks, and their matching iterations and priority can be found in the [issues page](https://github.com/esty6u/STORY-OF-LIFE/issues)
 
-The main project Kanban board can be found [here]()
+The main project Kanban board can be found [here](https://github.com/esty6u/STORY-OF-LIFE/projects)
 
 ### Total Estimation
 Each iteration estimation is set in [each milestone]()
