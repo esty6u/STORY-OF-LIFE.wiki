@@ -1,8 +1,8 @@
 ## How To Get The Code
-The code will be on your github page. For an explanation please contact the project team.(in progress)
+The code will be on our [github page.](https://github.com/esty6u/STORY-OF-LIFE)  (in progress)
 
 ## Project lisence
-Our code is an open source code with copyrights to JCE.
+This is an open source, free BSD license under the copyrights of "Azrieli - Jerusalem Collage of Engineering".
 
-## Labieres & Files
-Debug For any issues and technical support, you can contact us with the contact information on the [team page](https://github.com/esty6u/STORY-OF-LIFE/wiki/Team)
+## Technical Support and Bugs
+For any problem and technical support you can contact us with the contact details at the following page: Team page.  [team page](https://github.com/esty6u/STORY-OF-LIFE/wiki/Team)
