@@ -61,18 +61,12 @@ Each meeting summary and reviews can be found in the respective iteration docume
 ### Retrospective
 Retrospective information will be relevant from the first iteration forward.
 
-## Next Iteration Planning
-The first iteration planning can be found [here]()
-
-
-
 ## prototype
 
-## Documentation of Relevant links
+## Process, Methods & Tools
 * Visual Studio Code
 * Firebase Database
 * angular
 
-## Process, Methods & Tools
-
-## Task Management
+## Next Iteration Planning
+The first iteration planning can be found [here]()
