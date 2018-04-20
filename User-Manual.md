@@ -1,5 +1,6 @@
 ## About the App
-'ORT' is a web-app that help 
+'ORT' is a web-app that will enable teachers, parents and students to monitor and access school experiences that include grades, messages, photo galleries, an adjusted personal study program to each student. each child is treated by the organization and his various staff.
+This app is here to let the parents/teachers get information about student's  process.
 
 #### Install
 
