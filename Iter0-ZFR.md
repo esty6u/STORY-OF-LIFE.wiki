@@ -58,8 +58,17 @@ Each iteration estimation is set in [each milestone]()
 ## Documentation
 ### Meeting Summaries
 Each meeting summary and reviews can be found in the respective iteration documentation page on the wiki starting from the first iteration.
+
 ### Retrospective
-Retrospective information will be relevant from the first iteration forward.
+#### •	Administrator:
+The number of admin users will be single one. This user is in charge over managing the system and will have the widest access to the system compared to other users. The administrator is the only one who can create new users (such as teacher, parent and student) including the user name and password, delete users, control over the messages system and the gallery. 
+#### •	Teacher
+The number of teacher users will be about 100. The teacher is responsible for making the individual study program for each student, monitor the student's experiences in school, uploading photos to the gallery, create an individual life story for each student, and send messages to the parents about public information and personal.
+#### •	student:
+This type of user has a large number in our system, the number of student users will range about 720-1000 students per period (40 students in class double 6 classes for period double 3 years). Student needs to fill in data about himself – which courses he prefers to learn, the best way for him to learn, what his strengths are, review his personal studying program the teacher build for him and the experiences he had in school through a photo gallery and "life stories" that the teacher created for him. 
+#### •	Parent:
+This type of user has the largest number in our system. The number of users will be around 1500 per period (two parents for each student). This user will have the ability to see his child experiences in high school (life story's only). As well they will receive general messages and personal messages from the administrator and teachers that some of them will have to sign. 
+
 
 ## Prototype
 
