@@ -56,9 +56,19 @@ The main project Kanban board can be found [here]()
 Each iteration estimation is set in [each milestone]()
 
 ## Documentation
+### Meeting Summaries
+Each meeting summary and reviews can be found in the respective iteration documentation page on the wiki starting from the first iteration.
+### Retrospective
+Retrospective information will be relevant from the first iteration forward.
+
+## Next Iteration Planning
+The first iteration planning can be found [here]()
+
+
+
 ## prototype:
 ## Documentation of Relevant links
-## Meeting Summaries
+
 ## Process, Methods & Tools
-## Next Iteration Planning
+
 ## Task Management
