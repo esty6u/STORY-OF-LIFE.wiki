@@ -78,4 +78,5 @@ This type of user has the largest number in our system. The number of users will
 * angular
 
 ## Next Iteration Planning
-The first iteration planning can be found [here]()
+/////
+The first iteration planning can be found [here](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter1)
