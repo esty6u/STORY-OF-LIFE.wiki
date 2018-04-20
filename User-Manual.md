@@ -4,6 +4,10 @@
 
 ## Users
 There are 4 types of users in the systems , each one has diffrent access and clearance.
+* Administrator
+* Students
+* Teachers
+* Parents
 
 ***
 #### Technical Support and Bugs:
