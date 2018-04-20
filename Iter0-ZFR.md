@@ -66,8 +66,12 @@ The first iteration planning can be found [here]()
 
 
 
-## prototype:
+## prototype
+
 ## Documentation of Relevant links
+* Visual Studio Code
+* Firebase Database
+* angular
 
 ## Process, Methods & Tools
 
