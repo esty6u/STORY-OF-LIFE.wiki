@@ -40,8 +40,12 @@ In this iteration we begin to build the infrastructure of our application develo
 * [Rotem](https://github.com/RotemC1990) - The project's safety officer - responsible for checking the performance of the 
  tasks according to the schedule and performing the tests of the system.
 
-
 ## The document include:
+* [SRS-documantion](https://github.com/esty6u/STORY-OF-LIFE/wiki/SRS)
+* [SDS-documantion](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS)
+* [User manual](https://github.com/esty6u/STORY-OF-LIFE/wiki/User-Manual)
+* [Developer manual](https://github.com/esty6u/STORY-OF-LIFE/wiki/Development-Manual)
+
 ## Task Management
 ## Documentation
 ## prototype:
