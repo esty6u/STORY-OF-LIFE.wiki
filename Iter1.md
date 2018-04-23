@@ -1,5 +1,5 @@
 ## Iteration Goals
-In this iteration, we will start building the system's main page, which is the user's login page to the system. We will start building the main screen of the application after connecting each of our types of users (home page for administrator /teacher /parent /student) and the initial Database system.
+In this iteration, we will start building the main page of the system, separate it into different type of users in our system. For the administrator user we will create two main functions – 'add new user' and 'delete user'. In addition we will start working on initial database.
 
 ##### relevant user stories:
 US1 The administrator will be able login to the system.
