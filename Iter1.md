@@ -9,6 +9,11 @@ US4 Parent will be able login to the system.
 US5 The administrator will be able to create new users.
 US6 The administrator will be able to delete users.
 
+##### Initial Design
+• General Nav-Bar for all User types
+• App Login Page for administrator user contain two main functions – 'add new user' and 'delete user'
+• App Home page for teacher /parent /student separately.
+
 ## Initial Design
 ## Funcionality
 ## Team Roles
@@ -45,7 +50,7 @@ Scenario for testing.
     - add parent/teacher/student user to database.
     - Restrict permissions to parent/teacher user according to organization requirements.
 
-- We need to check if all this scenrios work.
+- We need to check if all this scenrios are checked an verified.
 
 
 ## Client Feedback
