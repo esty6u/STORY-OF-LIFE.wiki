@@ -77,7 +77,10 @@ you can see our devolopment at this moment in this [Link]()
 we all using Visual Studio Code to work on the app, our main programming language is angular2 and we merge the codes with pull and push commands by using the git commands and commit them.
 
 ## Risk Treatment
-
+- Application load - Great work with good algorithms made us achieve a great preforms.
+- Lack of knowledge of developments software - Lots of reading on internet really improve us and our knowledge with visual code tools.
+- Unfamiliarity with the development environment - Pretty the same as above.
+- Going off schedule - Great scheduling and lots of hours working on app would make us complete the app at the time.
 
 ## Next Iteration
 
