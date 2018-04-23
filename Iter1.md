@@ -10,9 +10,9 @@
 ## Total Estimation
 ##Screen Shots
 ## Documantion
-- ZFR
-- Prototype
-- SDS
+- [ZFR](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter0-ZFR)
+- [Prototype](https://github.com/esty6u/STORY-OF-LIFE/blob/master/PrototypeStory.vp)
+- [SDS](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS)
 
 ## CRC Cards
 ## Points summary
