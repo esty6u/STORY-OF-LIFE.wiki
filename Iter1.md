@@ -28,9 +28,9 @@ In this iteration, we will start building the system's main page, which is the u
 ## Task Management
 * [Main Task Board](https://github.com/esty6u/STORY-OF-LIFE/projects/2)
 
-## Total Estimation
+### Total Estimation
 * 8/5/18
-## Screen Shots of Task Board
+### Screen Shots of Task Board
 ## Documantion
 - [ZFR](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter0-ZFR)
 - [Prototype](https://github.com/esty6u/STORY-OF-LIFE/blob/master/PrototypeStory.vp)
