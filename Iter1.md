@@ -35,6 +35,7 @@ In this iteration, we will start building the system's main page, which is the u
 ![before](https://image.ibb.co/eTH5wx/kanban_before.png)
 
 - mid:
+![mid](https://image.ibb.co/cC7iic/kanban_mid.png)
 
 - after:
 
