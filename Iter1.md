@@ -30,6 +30,8 @@ in this iteration we will focus on User and Admin CRC Cards. you can see the car
 - Setting up the development environment
 
 ## Code review
+During Iteration 1 we encountered a number of small problems such as: designing the login page, building the categories for each function in the system, and more ... because we are a team that usually work together, each one helped to each other in this problems. -- add more
+
 ## Retrospective
 ## Testing
 ## Client Feedback
