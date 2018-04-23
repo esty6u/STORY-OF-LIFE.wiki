@@ -83,4 +83,20 @@ we all using Visual Studio Code to work on the app, our main programming languag
 - Going off schedule - Great scheduling and lots of hours working on app would make us complete the app at the time.
 
 ## Next Iteration
+### In the next iteration we will work on:
+User Stories
+- US5,  US6 Administrator will be able to add/remove users.
+- US7 A student will building a schedule. 
+- US8 A teacher will create a schedule according to student choices.
+
+Design
+- Administrator, student, teacher Home page
+- student - schedule
+- teacher - schedule according to student choices.
+
+Functionalty
+- add/ remove users.
+- Receive schedule from student.  
+- Teacher - create schedule to student
+
 
