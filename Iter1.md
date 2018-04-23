@@ -35,7 +35,7 @@ During Iteration 1 we encountered a number of small problems such as: designing 
 
 ## Testing
 Scenario for testing.
-  - US1 Administrator will be able to log in into the system:
+  - US1 Administrator will be able to log in into the system
     - create administrator user in the system.
     - add administrator user to database.
   - US6 Administrator will be able to add user to system
