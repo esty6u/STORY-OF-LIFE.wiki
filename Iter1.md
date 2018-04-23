@@ -1,13 +1,13 @@
 ## Iteration Goals
-In this iteration, we will start building the main page of the system, separate it into different type of users in our system. For the administrator user we will create two main functions – 'add new user' and 'delete user'. In addition we will start working on initial database.
+In this iteration, we will start building the system's main page, which is the user's login page to the system. We will start building the main screen of the application after connecting each of our types of users (home page for administrator /teacher /parent /student) and the initial Database system.
 
 ##### relevant user stories:
-* US1 The administrator will be able login to the system.
-* US2 Student will be able login to the system.
-* US3 Teacher will be able login to the system.
-* US4 Parent will be able login to the system.
-* US5 The administrator will be able to create new users.
-* US6 The administrator will be able to delete users.
+US1 The administrator will be able login to the system.
+US2 Student will be able login to the system.
+US3 Teacher will be able login to the system.
+US4 Parent will be able login to the system.
+US5 The administrator will be able to create new users.
+US6 The administrator will be able to delete users.
 
 ## Initial Design
 ## Funcionality
@@ -30,10 +30,23 @@ in this iteration we will focus on User and Admin CRC Cards. you can see the car
 - Setting up the development environment
 
 ## Code review
-During Iteration 1 we encountered a number of small problems such as: designing the login page, building the categories for each function in the system, and more ... because we are a team that usually work together, each one helped to each other in this problems. -- add more
+During Iteration 1 we encountered a number of small problems such as: designing the login page, building the categories for each function in the system, and more ... because we are a team that usually work together, each one helped to each other in this problems.
+ - add more
 
-## Retrospective
 ## Testing
+Scenario for testing.
+  - US1 Administrator will be able to log in into the system:
+    - create administrator user in the system.
+    - add administrator user to database.
+  - US6 Administrator will be able to add user to system
+    - check that administrator user could be able to create another user.
+    - check that administrator user could be able to add created user to database.
+  - US2 , US3 ,US4 parent,teacher, Student wiil be able to log in into the system.
+    - add parent/teacher/student user to database.
+    - Restrict permissions to parent/teacher user according to organization requirements.
+all this scenrios are checked an verified.
+
+
 ## Client Feedback
 ## Deployment
 ## Lecture Implemention
