@@ -44,7 +44,8 @@ Scenario for testing.
   - US2 , US3 ,US4 parent,teacher, Student wiil be able to log in into the system.
     - add parent/teacher/student user to database.
     - Restrict permissions to parent/teacher user according to organization requirements.
-all this scenrios are checked an verified.
+
+- We need to check if all this scenrios are checked an verified.
 
 
 ## Client Feedback
