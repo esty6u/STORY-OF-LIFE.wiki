@@ -3,16 +3,16 @@ In this iteration, we will start building the system's main page, which is the u
 
 ##### relevant user stories:
 * US1 The administrator will be able login to the system.
-* US2 Student will be able login to the system.
-* US3 Teacher will be able login to the system.
-* US4 Parent will be able login to the system.
-* US5 The administrator will be able to create new users.
-* US6 The administrator will be able to delete users.
+US2 Student will be able login to the system.
+US3 Teacher will be able login to the system.
+US4 Parent will be able login to the system.
+US5 The administrator will be able to create new users.
+US6 The administrator will be able to delete users.
 
 ##### Initial Design
-* General Nav-Bar for all User types
-* App Login Page for administrator user contain two main functions – 'add new user' and 'delete user'
-* App Home page for teacher /parent /student separately.
+• General Nav-Bar for all User types
+• App Login Page for administrator user contain two main functions – 'add new user' and 'delete user'
+• App Home page for teacher /parent /student separately.
 
 ## Initial Design
 ## Funcionality
@@ -52,9 +52,10 @@ Scenario for testing.
 
 - We need to check if all this scenrios are checked an verified.
 
-
-## Client Feedback
 ## Deployment
+you can see our devolopment at this moment in this [Link]()
+- Not yet available
+
 ## Lecture Implemention
 ## Process&Methods
 ## Risk Treatment
