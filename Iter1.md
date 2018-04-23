@@ -2,12 +2,12 @@
 In this iteration, we will start building the main page of the system, separate it into different type of users in our system. For the administrator user we will create two main functions – 'add new user' and 'delete user'. In addition we will start working on initial database.
 
 ##### relevant user stories:
-US1 The administrator will be able login to the system.
-US2 Student will be able login to the system.
-US3 Teacher will be able login to the system.
-US4 Parent will be able login to the system.
-US5 The administrator will be able to create new users.
-US6 The administrator will be able to delete users.
+* US1 The administrator will be able login to the system.
+* US2 Student will be able login to the system.
+* US3 Teacher will be able login to the system.
+* US4 Parent will be able login to the system.
+* US5 The administrator will be able to create new users.
+* US6 The administrator will be able to delete users.
 
 ## Initial Design
 ## Funcionality
