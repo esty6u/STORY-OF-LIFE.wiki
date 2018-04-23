@@ -26,7 +26,7 @@ In this iteration, we will start building the system's main page, which is the u
  tasks according to the schedule and performing the tests of the system.
 ## Task Management
 * [Main Task Board](https://github.com/esty6u/STORY-OF-LIFE/projects/2)
-* [issues-Product Backlog]()
+* [issues-Product Backlog](https://github.com/esty6u/STORY-OF-LIFE/issues)
 * [issues-Bug Report]()
 ## Total Estimation
 ##Screen Shots
