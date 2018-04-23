@@ -15,6 +15,15 @@ In this iteration, we will start building the system's main page, which is the u
 * App Home page for teacher /parent /student separately.
 ## Funcionality
 ## Team Roles
+* [Yaki](https://github.com/yakimartin) - The representative of the team who always in contact with the organization.
+   to.
+* [Michal](https://github.com/michalbn) - responsibilty to manage the schedule time of the development.
+* [Miriam](https://github.com/miriamsade11) - The "brain behind the scene" responsibilty of building the complexity 
+  algurithms in the system.
+* [Esty](https://github.com/esty6u) - The team's design artist - responsible for everything related to the app design 
+  ,responsible also for building the application according to user convenience.
+* [Rotem](https://github.com/RotemC1990) - The project's safety officer - responsible for checking the performance of the 
+ tasks according to the schedule and performing the tests of the system.
 ## Task Management
 ## Total Estimation
 ##Screen Shots
