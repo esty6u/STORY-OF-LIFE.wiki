@@ -54,7 +54,7 @@ Scenario for testing.
   - US1 Administrator will be able to log in into the system
     - create administrator user in the system.
     - add administrator user to database.
-  - US6 Administrator will be able to add user to system
+  - US5 Administrator will be able to add user to system
     - check that administrator user could be able to create another user.
     - check that administrator user could be able to add created user to database.
   - US2 , US3 ,US4 parent,teacher, Student wiil be able to log in into the system.
