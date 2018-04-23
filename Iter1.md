@@ -84,17 +84,17 @@ we all using Visual Studio Code to work on the app, our main programming languag
 
 ## Next Iteration
 ### In the next iteration we will work on:
-User Stories
+#### User Stories
 - US5,  US6 Administrator will be able to add/remove users.
 - US7 A student will building a schedule. 
 - US8 A teacher will create a schedule according to student choices.
 
-Design
+#### Design
 - Administrator, student, teacher Home page
 - student - schedule
 - teacher - schedule according to student choices.
 
-Functionalty
+#### Functionalty
 - add/ remove users.
 - Receive schedule from student.  
 - Teacher - create schedule to student
