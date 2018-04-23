@@ -1,8 +1,5 @@
 ## Iteration Goals
- ### At this Iteration we will work on:
- •	The login page and web user authentication.
-
- •	Create the home page of each user.
+In this iteration, we will start building the system's main page, which is the user's login page to the system. We will start building the main screen of the application after connecting each of our types of users (home page for administrator /teacher /parent /student) and the initial Database system.
 ## Initial Design
 ## Funcionality
 ## Team Roles
