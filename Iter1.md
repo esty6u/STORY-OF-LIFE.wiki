@@ -55,6 +55,13 @@ you can see our devolopment at this moment in this [Link]()
 - Not yet available
 
 ## Lecture Implemention
+- not yet
+
+## Feedback from client
+- not yet
+
 ## Process&Methods
+
+
 ## Risk Treatment
 ## Next Iteration
