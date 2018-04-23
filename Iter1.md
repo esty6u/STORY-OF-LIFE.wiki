@@ -45,7 +45,7 @@ Scenario for testing.
     - add parent/teacher/student user to database.
     - Restrict permissions to parent/teacher user according to organization requirements.
 
-- We need to check if all this scenrios are checked an verified.
+- We need to check if all this scenrios work.
 
 
 ## Client Feedback
