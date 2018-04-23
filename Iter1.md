@@ -25,7 +25,7 @@ In this iteration, we will start building the system's main page, which is the u
 * [Rotem](https://github.com/RotemC1990) - The project's safety officer - responsible for checking the performance of the 
  tasks according to the schedule and performing the tests of the system.
 ## Task Management
-* [Main Task Board]()
+* [Main Task Board](https://github.com/esty6u/STORY-OF-LIFE/projects/2)
 * [issues-Product Backlog]()
 * [issues-Bug Report]()
 ## Total Estimation
