@@ -73,7 +73,10 @@ you can see our devolopment at this moment in this [Link]()
 - not yet
 
 ## Process&Methods
-
+we all using Visual Studio Code to work on the app, our main programming language is angular2 and we merge the codes with pull and push commands by using the git commands and commit them.
 
 ## Risk Treatment
+
+
 ## Next Iteration
+
