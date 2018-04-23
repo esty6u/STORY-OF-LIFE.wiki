@@ -2,12 +2,12 @@
 In this iteration, we will start building the system's main page, which is the user's login page to the system. We will start building the main screen of the application after connecting each of our types of users (home page for administrator /teacher /parent /student) and the initial Database system.
 
 ##### relevant user stories:
-* US1 The administrator will be able login to the system.
-* US2 Student will be able login to the system.
-* US3 Teacher will be able login to the system.
-* US4 Parent will be able login to the system.
-* US5 The administrator will be able to create new users.
-* US6 The administrator will be able to delete users.
+US1 The administrator will be able login to the system.
+US2 Student will be able login to the system.
+US3 Teacher will be able login to the system.
+US4 Parent will be able login to the system.
+US5 The administrator will be able to create new users.
+US6 The administrator will be able to delete users.
 
 ## Initial Design
 ## Funcionality
@@ -22,7 +22,13 @@ In this iteration, we will start building the system's main page, which is the u
 
 ## CRC Cards
 in this iteration we will focus on User and Admin CRC Cards. you can see the cards in this [Link.](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS#crc-cards--class-diagrams)
+
 ## Points summary
+- Add an login page 
+- Deploy initial admin's setting page with basic working functionalities
+- Save manually users on database
+- Setting up the development environment
+
 ## Code review
 ## Retrospective
 ## Testing
