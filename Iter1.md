@@ -10,6 +10,10 @@
 ## Total Estimation
 ##Screen Shots
 ## Documantion
+- ZFR
+- Prototype
+- SDS
+
 ## CRC Cards
 ## Points summary
 ## Code review
