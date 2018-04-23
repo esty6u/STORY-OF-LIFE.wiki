@@ -15,6 +15,7 @@
 - [SDS](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS)
 
 ## CRC Cards
+in this iteration we will focus on User and Admin CRC Cards. you can see the cards in this [Link.](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS#crc-cards--class-diagrams)
 ## Points summary
 ## Code review
 ## Retrospective
