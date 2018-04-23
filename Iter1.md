@@ -1,7 +1,7 @@
 ## Iteration Goals
  ### At this Iteration we will work on:
  •	The login page and web user authentication.
- •	Create the home page of each user
+ •	Create the home page of each user.
 ## Initial Design
 ## Funcionality
 ## Team Roles
