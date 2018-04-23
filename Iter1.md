@@ -32,6 +32,7 @@ In this iteration, we will start building the system's main page, which is the u
 * 8/5/18
 ### Screen Shots of Task Board
 - before:
+![before](https://image.ibb.co/eTH5wx/kanban_before.png)
 
 - mid:
 
