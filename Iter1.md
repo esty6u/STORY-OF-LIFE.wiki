@@ -81,7 +81,7 @@ you can see our devolopment at this moment in this [Link]()
 - not yet
 
 ## Feedback from client
-- not yet
+The client does not find time to meet with us to provide us with an opinion on the project's progress so far.
 
 ## Process&Methods
 we all using Visual Studio Code to work on the app, our main programming language is angular2 and we merge the codes with pull and push commands by using the git commands and commit them.
