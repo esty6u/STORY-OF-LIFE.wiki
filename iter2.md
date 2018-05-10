@@ -6,6 +6,16 @@ In this iteration, we will start building the system's main page, which is the u
 * US7 A student will building a schedule. 
 * US8 A teacher will create a schedule according to student choices.
 
+#### Design
+- Administrator, student, teacher Home page
+- student - schedule
+- teacher - schedule according to student choices.
+
+#### Functionalty
+- add/ remove users.
+- Receive schedule from student.  
+- Teacher - create schedule to student
+
 
 ## Initial Design
 * General Nav-Bar for all User types
