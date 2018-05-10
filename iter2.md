@@ -1,7 +1,7 @@
 ## Iteration Goals
-In this iteration, we will start building the system's main page, which is the user's login page to the system. We will start building the main screen of the application after connecting each of our types of users (home page for administrator /teacher /parent /student) and the initial Database system.
+This iteration is very importent - our main goals is to design the main app functions , also to remove objects from the firebase DB.
 
-#### relevant user stories:
+we will put relevent to this user stories:
 * US5,  US6 Administrator will be able to add/remove users.
 * US7 A student will building a schedule. 
 * US8 A teacher will create a schedule according to student choices.
@@ -12,16 +12,15 @@ In this iteration, we will start building the system's main page, which is the u
 - teacher - schedule according to student choices.
 
 #### Functionalty
-- add/ remove users.
+- remove users.
 - Receive schedule from student.  
 - Teacher - create schedule to student
-
 
 ## Initial Design
 * General Nav-Bar for all User types
 * App Login Page for administrator user contain two main functions – 'add new user' and 'delete user'
 * App Home page for teacher /parent /student separately.
-## Funcionality
+
 ## Team Roles
 * [Yaki](https://github.com/yakimartin) - The representative of the team who always in contact with the organization.
    to.
