@@ -110,17 +110,15 @@ we all using Visual Studio Code to work on the app, our main programming languag
 - US14 The administrator will be able to write messages.
 - US15 A teacher will be able to write messages.
 - US16 A parent will be able to sign the certificates he was asked to sign.
-- US17 A teacher will be able to create a customized schedule for the student.
-- US18 A student will be able to choose subjects.
 
 #### Design
-- Administrator, student, teacher Home page
-- student - schedule
+- Administrator, student, teacher messages page
+- parent - sign about the certificates he was asked to sign
 - teacher - schedule according to student choices.
 
 #### Functionalty
-- add/ remove users.
-- Receive schedule from student.  
-- Teacher - create schedule to student
+- System messages.
+- Parent certification system.  
+
 
 
