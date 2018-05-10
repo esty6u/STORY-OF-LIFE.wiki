@@ -66,8 +66,8 @@ in this iteration we will focus on User and Admin , Student , Teacher CRC Cards 
 
 
 ## Code review
-During Iteration 1 we encountered a number of small problems such as: designing the login page, building the categories for each function in the system, register users to firebase and more .
- because we are a team that usually work together, each one helped to each other in this problems.
+During Iteration 2 we encountered a number of small problems in: delete user to the db, Extract information from the DB to build schedule and more.
+because we are a team that usually work together, each one helped to each other in this problems.
 
 
 ## Testing
