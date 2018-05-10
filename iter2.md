@@ -55,7 +55,7 @@ we will put relevent to this user stories:
 
 
 ## CRC Cards
-in this iteration we will focus on User and Admin CRC Cards , Student card and Teacher card. you can see the cards in this [Link.](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS#crc-cards--class-diagrams)
+in this iteration we will focus on User and Admin , Student , Teacher CRC Cards . you can see the cards in this [Link.](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS#crc-cards--class-diagrams)
 
 ## Points summary
 - Add an login page 
