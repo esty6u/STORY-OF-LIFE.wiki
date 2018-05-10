@@ -2,7 +2,7 @@
 This iteration is very importent - our main goals is to design the main app functions , also to remove objects from the firebase DB.
 
 we will put relevent to this user stories:
-* US5,  US6 Administrator will be able to add/remove users.
+* US5,  US6 Administrator will be able to remove users.
 * US7 A student will building a schedule. 
 * US8 A teacher will create a schedule according to student choices.
 
@@ -58,10 +58,12 @@ we will put relevent to this user stories:
 in this iteration we will focus on User and Admin , Student , Teacher CRC Cards . you can see the cards in this [Link.](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS#crc-cards--class-diagrams)
 
 ## Points summary
-- Add an login page 
-- Deploy initial admin's setting page with basic working functionalities
-- Save manually users on database
-- Setting up the development environment
+- add button to delete users.
+- Deploy initial admin's setting page with basic working functionalities.
+- Save manually users on database.
+- Create the functionality of building the student's schedule. 
+* Create the functionality of building the teacher's schedule..
+
 
 ## Code review
 During Iteration 1 we encountered a number of small problems such as: designing the login page, building the categories for each function in the system, register users to firebase and more .
