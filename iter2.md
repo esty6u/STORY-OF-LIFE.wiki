@@ -48,10 +48,11 @@ we will put relevent to this user stories:
 
 
 ## Documantion
+- [itr 1](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter1)
 - [ZFR](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter0-ZFR)
 - [Prototype](https://github.com/esty6u/STORY-OF-LIFE/blob/master/PrototypeStory.vp)
 - [SDS](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS)
-- [itr 1](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter1)
+
 
 ## CRC Cards
 in this iteration we will focus on User and Admin CRC Cards. you can see the cards in this [Link.](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS#crc-cards--class-diagrams)
