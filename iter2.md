@@ -27,13 +27,13 @@ In this iteration, we will start building the system's main page, which is the u
 * [Main Task Board](https://github.com/esty6u/STORY-OF-LIFE/projects/2)
 
 ### Total Estimation
-* 8/5/18
+* 20/5/18
 ### Screen Shots of Task Board
 - before:
-![before](https://image.ibb.co/eTH5wx/kanban_before.png)
+![before](https://image.ibb.co/mg48Ty/24.png)
 
 - middle:
-![mid](https://image.ibb.co/cC7iic/kanban_mid.png)
+![mid](https://image.ibb.co/fTG58y/25.png)
 
 - after:
 
