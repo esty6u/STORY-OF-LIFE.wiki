@@ -17,9 +17,8 @@ we will put relevent to this user stories:
 - Teacher - create schedule to student
 
 ## Initial Design
-* General Nav-Bar for all User types
-* App Login Page for administrator user contain two main functions – 'add new user' and 'delete user'
-* App Home page for teacher /parent /student separately.
+* App Login Page for administrator user contain two main functions – 'delete user'
+* App schedule page for teacher /student separately.
 
 ## Team Roles
 * [Yaki](https://github.com/yakimartin) - The representative of the team who always in contact with the organization.
