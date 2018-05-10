@@ -88,7 +88,7 @@ you can see our devolopment at this moment in this [Link]()
 - not yet
 
 ## Feedback from client
-The client does not find time to meet with us to provide us with an opinion on the project's progress so far.
+- need to add
 
 ## Process&Methods
 we all using Visual Studio Code to work on the app, our main programming language is angular2 and we merge the codes with pull and push commands by using the git commands and commit them.
@@ -102,9 +102,16 @@ we all using Visual Studio Code to work on the app, our main programming languag
 ## Next Iteration
 ### In the next iteration we will work on:
 #### User Stories
-- US5,  US6 Administrator will be able to add/remove users.
-- US7 A student will building a schedule. 
-- US8 A teacher will create a schedule according to student choices.
+- US9 A student will be able to watch private messages.
+- US10 A parent will be able to watch private messages.
+- US11 A teacher will be able to watch private messages.
+- US12 The administrator will be able to watch private messages.
+- US13 All users will be able to watch public messages.
+- US14 The administrator will be able to write messages.
+- US15 A teacher will be able to write messages.
+- US16 A parent will be able to sign the certificates he was asked to sign.
+- US17 A teacher will be able to create a customized schedule for the student.
+- US18 A student will be able to choose subjects.
 
 #### Design
 - Administrator, student, teacher Home page
