@@ -45,8 +45,6 @@ we will put relevent to this user stories:
 
 - after:
 
-
-
 ## Documantion
 - [itr 1](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter1)
 - [ZFR](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter0-ZFR)
@@ -72,17 +70,15 @@ because we are a team that usually work together, each one helped to each other 
 
 ## Testing
 Scenario for testing.
-  - US1 Administrator will be able to log in into the system
-    - create administrator user in the system.
-    - add administrator user to database.
-  - US5 Administrator will be able to add user to system
-    - check that administrator user could be able to create another user.
-    - check that administrator user could be able to add created user to database.
-  - US2 , US3 ,US4 parent,teacher, Student wiil be able to log in into the system.
-    - add parent/teacher/student user to database.
-    - Restrict permissions to parent/teacher user according to organization requirements.
-
-- We need to check if all this scenrios are checked and verified.
+  -  US5,  US6 Administrator will be able to remove users
+    -  button to delete users .
+    - delete users from DB.
+  - US7 A student will building a schedule.
+    - Implementing a button to create a schedule.
+    - Saving student choices in the db.
+  - US8 A teacher will create a schedule according to student choices.
+    - Implementing a button to create a schedule.
+    - pull student choices from the db.
 
 ## Deployment
 you can see our devolopment at this moment in this [Link]()
