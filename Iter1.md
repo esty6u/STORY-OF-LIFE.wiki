@@ -7,7 +7,7 @@ In this iteration, we will start building the system's main page, which is the u
 * US3 Teacher will be able login to the system.
 * US4 Parent will be able login to the system.
 * US5 The administrator will be able to create new users.
-* US6 The administrator will be able to delete users.
+
 
 ## Initial Design
 * General Nav-Bar for all User types
