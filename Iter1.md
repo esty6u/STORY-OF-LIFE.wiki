@@ -80,7 +80,7 @@ you can see our devolopment at this moment in this [Link]()
 - Not yet available
 
 ## Lecture Implemention
-- not yet
+In this iteration we worked a lot on imagine how the database will be , we implemented a trees to check how the DB works at firebase, and checks how to extract or insert data to that DB , after a lot of reading we add a success on storing users in the DB for our login method , what we implemented from the Lecture was team work and deep research on what we need, we were very glad with this results and we agreed to continue with this path.
 
 ## Feedback from client
 The client does not find time to meet with us to provide us with an opinion on the project's progress so far.
