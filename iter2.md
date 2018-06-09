@@ -44,6 +44,7 @@ we will put relevent to this user stories:
 ![mid](https://image.ibb.co/fTG58y/25.png)
 
 - after:
+![after](https://image.ibb.co/ktOHXo/35.png)
 
 ## Documantion
 - [itr 1](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter1)
