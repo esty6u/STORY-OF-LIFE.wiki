@@ -91,7 +91,7 @@ you can see our devolopment at this moment in this [Link]()
 - Not yet available
 
 ## Lecture Implemention
-we learned several things from the lecture, for example: Lecture 4 - design, we learned to make a format of what we want to acomplish from this app on the visual basic,by this format we worked and made an intial design of the app's major functions and tools. Lecture 5 - planning, we learned to plan our time more effective by sperating major assignments to little ones and because of that we could spread them to all team members , also we scheduled the entire iteration by steps we need to finish in a period of time , becasuse of all of this implementions we achived a lot and finished most of our work for this iteration.
+we learned several things from the lecture, for example: Lecture 5 - planning, we learned to plan our time more effective by sperating major assignments to little ones and because of that we could spread them to all team members , also we scheduled the entire iteration by steps we need to finish in a period of time , becasuse of all of this implementions we achived a lot and finished most of our work for this iteration.
 
 ## Feedback from client
 The customers liked what we had done so far, including the first iteration. They liked the pages of the teacher, student, parent and the administrator. They less liked the background of each page and asked us to change the background to light purple on all pages.
