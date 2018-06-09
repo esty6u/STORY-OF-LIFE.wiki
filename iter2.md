@@ -78,8 +78,12 @@ Scenario for testing.
     - Implementing a button to create a schedule.
     - Saving student choices in the db.
   - US8 A teacher will create a schedule according to student choices.
-    - Implementing a button to create a schedule.
+    - Pull student choices from the db.
+    - Create schedule file for each student and upload the files to DB.
     - pull student choices from the db.
+-all this scenrios are checked and verified except US8- "A teacher will create a schedule according to student choices."
+We are currently unable to upload files to DB. 
+We work on it and hope that by Sunday we will finish the iteration
 
 ## Deployment
 you can see our devolopment at this moment in this [Link]()
