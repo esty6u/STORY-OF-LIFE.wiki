@@ -56,11 +56,14 @@ we will put relevent to this user stories:
 in this iteration we will focus on User and Admin , Student , Teacher CRC Cards . you can see the cards in this [Link.](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS#crc-cards--class-diagrams)
 
 ## Points summary
-- add button to delete users.
-- Deploy initial admin's setting page with basic working functionalities.
-- Save manually users on database.
-- Create the functionality of building the student's schedule. 
-* Create the functionality of building the teacher's schedule..
+- add button to watch private messages.
+- add button to watch public messages.
+- add button to write messages.
+- add check box to sign on the certificates.
+
+- Save messages on database.
+- Create the functionality of building the messages. 
+* Create the functionality of building the sign on the certificates.
 
 
 ## Code review
