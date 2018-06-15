@@ -28,16 +28,16 @@ we will put relevent to this user stories:
 * [Main Task Board](https://github.com/esty6u/STORY-OF-LIFE/projects/2)
 
 ### Total Estimation
-* 3/6/18
+* 20/6/18
 ### Screen Shots of Task Board
 - before:
-![before](https://image.ibb.co/eJLgpd/36.png)
+![before](https://image.ibb.co/ghSu9d/38.png)
 
 - middle:
-![mid](https://image.ibb.co/kuSpaJ/37.png)
+![mid]()
 
 - after:
---not yet
+-- not yet
 
 ## Documantion
 - [itr 3](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter2)
