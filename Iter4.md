@@ -59,8 +59,7 @@ in this iteration we will focus on User and Admin , Student , Teacher CRC Cards 
 - Create the functionality of building the gallery board. 
 
 ## Code review
-During Iteration 3 we encountered a number of small problems in: save messages no the db, Extract information from the DB to build messages board and more.
-because we are a team that usually work together, each one helped to each other in this problems.
+- not yet
 
 
 ## Testing
@@ -97,4 +96,5 @@ we all using Visual Studio Code to work on the app, our main programming languag
 - Unfamiliarity with the development environment - Pretty the same as above.
 - Going off schedule - Great scheduling and lots of hours working on app would make us complete the app at the time.
 
-
+## Security
+firebase autentication for user login , password less then 6 are not exepteble.
