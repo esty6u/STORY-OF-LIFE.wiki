@@ -40,7 +40,7 @@ we will put relevent to this user stories:
 -- not yet
 
 ## Documantion
-- [itr 3](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter2)
+- [itr 3](https://github.com/esty6u/STORY-OF-LIFE/wiki/iter3)
 - [itr 2](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter2)
 - [itr 1](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter1)
 - [ZFR](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter0-ZFR)
