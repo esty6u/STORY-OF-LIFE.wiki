@@ -115,23 +115,17 @@ we all using Visual Studio Code to work on the app, our main programming languag
 ## Next Iteration
 ### In the next iteration we will work on:
 #### User Stories
-- US9 A student will be able to watch private messages.
-- US10 A parent will be able to watch private messages.
-- US11 A teacher will be able to watch private messages.
-- US12 The administrator will be able to watch private messages.
-- US13 All users will be able to watch public messages.
-- US14 The administrator will be able to write messages.
-- US15 A teacher will be able to write messages.
-- US16 A parent will be able to sign the certificates he was asked to sign.
-
+- US18 The administrator will be able to reset the user password.
+- US19 A teacher will be able to enter the gallery and view pictures.
+- US20 A parent will be able to enter the gallery and view pictures.
+- US21 A student will be able to enter the gallery and view pictures.
 #### Design
-- Administrator, student, teacher messages page
-- parent - sign about the certificates he was asked to sign
-- teacher - schedule according to student choices.
+- Administrator, student, teacher, parent gallery page
 
 #### Functionalty
-- System messages.
-- Parent certification system.  
+- administrator will be able to reset the user password
+- teacher - upload pictures to the gallery
+- teacher, parent , student- view pictures from the gallery
 
 
 
