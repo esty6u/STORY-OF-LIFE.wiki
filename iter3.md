@@ -96,9 +96,6 @@ Scenario for testing.
 you can see our devolopment at this moment in this [Link]()
 - Not yet available
 
-## Lecture Implemention
-we learned several things from the lecture, for example: Lecture 5 - planning, we learned to plan our time more effective by sperating major assignments to little ones and because of that we could spread them to all team members , also we scheduled the entire iteration by steps we need to finish in a period of time , becasuse of all of this implementions we achived a lot and finished most of our work for this iteration.
-
 ## Feedback from client
 The customers liked what we had done so far.They liked the pages of the teacher, student, parent and the administrator. 
 They asked from us to add a calendar in the teacher's page. We will see if it will be possible in terms of time.
