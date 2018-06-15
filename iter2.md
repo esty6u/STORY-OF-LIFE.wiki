@@ -93,7 +93,6 @@ we learned several things from the lecture, for example: Lecture 5 - planning, w
 
 ## Feedback from client
 The customers liked what we had done so far, including the first iteration. They liked the pages of the teacher, student, parent and the administrator. They less liked the background of each page and asked us to change the background to light purple on all pages.
-They also asked us to add a calendar to the teacher's page. We will see if it will be possible in terms of time.
 
 ## Process&Methods
 we all using Visual Studio Code to work on the app, our main programming language is angular2 and we merge the codes with pull and push commands by using the git commands and commit them.
