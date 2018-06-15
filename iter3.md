@@ -42,7 +42,7 @@ we will put relevent to this user stories:
 ![mid](https://image.ibb.co/kuSpaJ/37.png)
 
 - after:
-![after]()
+![after](https://image.ibb.co/ghSu9d/38.png)
 
 ## Documantion
 - [itr 1](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter1)
