@@ -61,12 +61,12 @@ in this iteration we will focus on User and Admin , Student , Teacher CRC Cards 
 - add button to write messages.
 - add check box to sign on the certificates.
 - Save messages on database.
-- Create the functionality of building the messages. 
-- Create the functionality of building the sign on the certificates.
+- Create the functionality of building the messages board. 
+- Create the functionality of building the sign on the certificates board.
 
 
 ## Code review
-During Iteration 2 we encountered a number of small problems in: delete user to the db, Extract information from the DB to build schedule and more.
+During Iteration 3 we encountered a number of small problems in: save messages no the db, Extract information from the DB to build messages board and more.
 because we are a team that usually work together, each one helped to each other in this problems.
 
 
