@@ -51,5 +51,50 @@ we will put relevent to this user stories:
 ## CRC Cards
 in this iteration we will focus on User and Admin , Student , Teacher CRC Cards . you can see the cards in this [Link.](https://github.com/esty6u/STORY-OF-LIFE/wiki/SDS#crc-cards--class-diagrams)
 
+## Points summary
+- add button to reset the user password.
+- add button to enter the gallery and view pictures.
+- add button to upload pictures to the gallery.
+- Save pictures on database.
+- Create the functionality of building the gallery board. 
+
+## Code review
+During Iteration 3 we encountered a number of small problems in: save messages no the db, Extract information from the DB to build messages board and more.
+because we are a team that usually work together, each one helped to each other in this problems.
+
+
+## Testing
+Scenario for testing.
+
+
+- US18 The administrator will be able to reset the user password.
+- US19 A teacher will be able to enter the gallery and view pictures.
+- US20 A parent will be able to enter the gallery and view pictures.
+- US21 A student will be able to enter the gallery and view pictures.
+
+
+ - US18 The administrator will be able to reset the user password.
+    - enter to reset passworde section.
+    - select user and change his password.
+    - check if DB is update
+ - US19, US20, US21 - The teacher/parent/student will able to enter the gallery and view pictures
+    - enter to gallery section.
+    - check if the pictures exist. 
+
+## Deployment
+you can see our devolopment at this moment in this [Link]()
+- Not yet available
+
+## Feedback from client
+- not yet
+
+## Process&Methods
+we all using Visual Studio Code to work on the app, our main programming language is angular2 and we merge the codes with pull and push commands by using the git commands and commit them.
+
+## Risk Treatment
+- Application load - Great work with good algorithms made us achieve a great preforms.
+- Lack of knowledge of developments software - Lots of reading on internet really improve us and our knowledge with visual code tools.
+- Unfamiliarity with the development environment - Pretty the same as above.
+- Going off schedule - Great scheduling and lots of hours working on app would make us complete the app at the time.
 
 
