@@ -10,18 +10,13 @@ we will put relevent to this user stories:
 - US16 A parent will be able to sign the certificates he was asked to sign.
 
 #### Design
-- Administrator, student, teacher Home page
-- student - schedule
+- Administrator, student, teacher messages page
+- parent - sign about the certificates he was asked to sign
 - teacher - schedule according to student choices.
 
 #### Functionalty
-- remove users.
-- Receive schedule from student.  
-- Teacher - create schedule to student
-
-## Initial Design
-* App Login Page for administrator user contain two main functions – 'delete user'
-* App schedule page for teacher /student separately.
+- System messages.
+- Parent certification system.  
 
 ## Team Roles
 * [Yaki](https://github.com/yakimartin) - The representative of the team who always in contact with the organization.
