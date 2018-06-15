@@ -64,14 +64,6 @@ in this iteration we will focus on User and Admin , Student , Teacher CRC Cards 
 
 ## Testing
 Scenario for testing.
-
-
-- US18 The administrator will be able to reset the user password.
-- US19 A teacher will be able to enter the gallery and view pictures.
-- US20 A parent will be able to enter the gallery and view pictures.
-- US21 A student will be able to enter the gallery and view pictures.
-
-
  - US18 The administrator will be able to reset the user password.
     - enter to reset passworde section.
     - select user and change his password.
