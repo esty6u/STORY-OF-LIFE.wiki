@@ -60,10 +60,9 @@ in this iteration we will focus on User and Admin , Student , Teacher CRC Cards 
 - add button to watch public messages.
 - add button to write messages.
 - add check box to sign on the certificates.
-
 - Save messages on database.
 - Create the functionality of building the messages. 
-* Create the functionality of building the sign on the certificates.
+- Create the functionality of building the sign on the certificates.
 
 
 ## Code review
