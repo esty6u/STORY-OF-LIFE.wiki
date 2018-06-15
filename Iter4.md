@@ -34,7 +34,7 @@ we will put relevent to this user stories:
 ![before](https://image.ibb.co/ghSu9d/38.png)
 
 - middle:
-![mid]()
+![mid](https://image.ibb.co/jojAFJ/39.png)
 
 - after:
 -- not yet
