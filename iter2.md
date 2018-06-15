@@ -114,7 +114,8 @@ we all using Visual Studio Code to work on the app, our main programming languag
 - US13 All users will be able to watch public messages.
 - US14 The administrator will be able to write messages.
 - US15 A teacher will be able to write messages.
-- US16 A parent will be able to sign the certificates he was asked to sign.
+- US16 A teacher will be able to delete messages.
+- US17 A parent will be able to sign the certificates he was asked to sign.
 
 #### Design
 - Administrator, student, teacher messages page
