@@ -33,7 +33,7 @@ we will put relevent to this user stories:
 * [Main Task Board](https://github.com/esty6u/STORY-OF-LIFE/projects/2)
 
 ### Total Estimation
-* 20/5/18
+* 3/6/18
 ### Screen Shots of Task Board
 - before:
 ![before](https://image.ibb.co/mg48Ty/24.png)
