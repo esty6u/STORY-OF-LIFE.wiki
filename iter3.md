@@ -36,7 +36,7 @@ we will put relevent to this user stories:
 * 3/6/18
 ### Screen Shots of Task Board
 - before:
-![before](https://image.ibb.co/mg48Ty/24.png)
+![before](https://image.ibb.co/eJLgpd/36.png)
 
 - middle:
 ![mid](https://image.ibb.co/fTG58y/25.png)
