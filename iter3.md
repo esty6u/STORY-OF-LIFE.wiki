@@ -45,6 +45,7 @@ we will put relevent to this user stories:
 ![after](https://image.ibb.co/ghSu9d/38.png)
 
 ## Documantion
+- [itr 2](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter2)
 - [itr 1](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter1)
 - [ZFR](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter0-ZFR)
 - [Prototype](https://github.com/esty6u/STORY-OF-LIFE/blob/master/PrototypeStory.vp)
