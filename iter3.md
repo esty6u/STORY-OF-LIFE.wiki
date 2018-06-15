@@ -1,6 +1,4 @@
 ## Iteration Goals
-This iteration is very importent - our main goals is to design the main app functions , also to remove objects from the firebase DB.
-
 we will put relevent to this user stories:
 - US9 A student will be able to watch private messages.
 - US10 A parent will be able to watch private messages.
