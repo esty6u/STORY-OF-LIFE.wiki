@@ -7,7 +7,8 @@ we will put relevent to this user stories:
 - US13 All users will be able to watch public messages.
 - US14 The administrator will be able to write messages.
 - US15 A teacher will be able to write messages.
-- US16 A parent will be able to sign the certificates he was asked to sign.
+- US16 A teacher will be able to delete messages.
+- US17 A parent will be able to sign the certificates he was asked to sign.
 
 #### Design
 - Administrator, student, teacher messages page
@@ -72,9 +73,15 @@ because we are a team that usually work together, each one helped to each other 
 
 ## Testing
 Scenario for testing.
-  -  US5,  US6 Administrator will be able to remove users
-    -  button to delete users .
-    - delete users from DB.
+  - US9,US10,US11,US12,US13 - The Administrator/student/parent/teacher will be able to see private/public messages 
+    - enter send message section.
+    - input data to the fields and press send message.
+    - check if the users got the message by checking their user's Message list.
+ - US14, US15 - The Administrator/teacher will be able to send private/public messages
+    - enter send message section.
+    - input data to the fields and press send message.
+    - check if the users got the message by checking their user's Message list.
+
   - US7 A student will building a schedule.
     - Implementing a button to create a schedule.
     - Saving student choices in the db.
@@ -82,6 +89,15 @@ Scenario for testing.
     - Pull student choices from the db.
     - Create schedule file for each student and upload the files to DB.
     - pull student choices from the db.
+
+US9 A student will be able to watch private messages.
+US10 A parent will be able to watch private messages.
+US11 A teacher will be able to watch private messages.
+US12 The administrator will be able to watch private messages.
+US13 All users will be able to watch public messages.
+US14 The administrator will be able to write messages.
+US15 A teacher will be able to write messages.
+US16 A parent will be able to sign the certificates he was asked to sign.
 
 * all this scenrios are checked and verified.
 
