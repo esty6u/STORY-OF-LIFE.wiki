@@ -39,10 +39,10 @@ we will put relevent to this user stories:
 ![before](https://image.ibb.co/eJLgpd/36.png)
 
 - middle:
-![mid](https://image.ibb.co/fTG58y/25.png)
+![mid](https://image.ibb.co/kuSpaJ/37.png)
 
 - after:
-![after](https://image.ibb.co/ktOHXo/35.png)
+![after]()
 
 ## Documantion
 - [itr 1](https://github.com/esty6u/STORY-OF-LIFE/wiki/Iter1)
