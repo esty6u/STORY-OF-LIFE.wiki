@@ -24,11 +24,12 @@ In this iteration we begin to build the infrastructure of our application develo
 * **US13** All users  will be able to watch public messages.
 * **US14** The administrator will be able to write messages.
 * **US15** A teacher will be able to write messages.
-* **US16** A parent will be able to sign the certificates he was asked to sign.
-* **US17** The administrator will be able to reset the user password.
-* **US18** A teacher will be able to enter the gallery and view pictures.
-* **US19** A parent will be able to enter the gallery and view pictures.
-* **US20** A student will be able to enter the gallery and view pictures.
+* **US16** A teacher will be able to delete messages.
+* **US17** A parent will be able to sign the certificates he was asked to sign.
+* **US18** The administrator will be able to reset the user password.
+* **US19** A teacher will be able to enter the gallery and view pictures.
+* **US20** A parent will be able to enter the gallery and view pictures.
+* **US21** A student will be able to enter the gallery and view pictures.
 ## Team Roles
 * [Yaki](https://github.com/yakimartin) - The representative of the team who always in contact with the organization.
    to.
