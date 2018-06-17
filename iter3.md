@@ -8,16 +8,15 @@ we will put relevent to this user stories:
 - US14 The administrator will be able to write messages.
 - US15 A teacher will be able to write messages.
 - US16 A teacher will be able to delete messages.
-- US17 A parent will be able to sign the certificates he was asked to sign.
+
 
 #### Design
 - Administrator, student, teacher messages page
-- parent - sign about the certificates he was asked to sign
 - teacher - schedule according to student choices.
 
 #### Functionalty
 - System messages.
-- Parent certification system.  
+
 
 ## Team Roles
 * [Yaki](https://github.com/yakimartin) - The representative of the team who always in contact with the organization.
@@ -63,7 +62,6 @@ in this iteration we will focus on User and Admin , Student , Teacher CRC Cards 
 - add check box to sign on the certificates.
 - Save messages on database.
 - Create the functionality of building the messages board. 
-- Create the functionality of building the sign on the certificates board.
 
 
 ## Code review
@@ -85,10 +83,6 @@ Scenario for testing.
     - press delete button.
     - check if deleted from the Message list.
     - check if removed from DB. 
- - US17 A parent will be able to sign the certificates he was asked to sign.
-    - enter to certificates section.
-    - press on the check box
-    - check if its save on DB. 
 
 * all this scenrios are checked and verified.
 
@@ -112,6 +106,7 @@ we all using Visual Studio Code to work on the app, our main programming languag
 ## Next Iteration
 ### In the next iteration we will work on:
 #### User Stories
+- US17 A parent will be able to sign the certificates he was asked to sign.
 - US18 The administrator will be able to reset the user password.
 - US19 A teacher will be able to enter the gallery and view pictures.
 - US20 A parent will be able to enter the gallery and view pictures.
