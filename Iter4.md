@@ -1,5 +1,6 @@
 ## Iteration Goals
 we will put relevent to this user stories:
+- US17 A parent will be able to sign the certificates he was asked to sign.
 - US18 The administrator will be able to reset the user password.
 - US19 A teacher will be able to enter the gallery and view pictures.
 - US20 A parent will be able to enter the gallery and view pictures.
@@ -7,11 +8,13 @@ we will put relevent to this user stories:
 
 #### Design
 - Administrator, student, teacher, parent gallery page
+- parent - sign about the certificates he was asked to sign
 
 #### Functionalty
 - administrator will be able to reset the user password
 - teacher - upload pictures to the gallery
-- teacher, parent , student- view pictures from the gallery  
+- teacher, parent , student- view pictures from the gallery 
+- Parent certification system.   
 
 ## Team Roles
 * [Yaki](https://github.com/yakimartin) - The representative of the team who always in contact with the organization.
@@ -57,6 +60,7 @@ in this iteration we will focus on User and Admin , Student , Teacher CRC Cards 
 - add button to upload pictures to the gallery.
 - Save pictures on database.
 - Create the functionality of building the gallery board. 
+- Create the functionality of building the sign on the certificates board.
 
 ## Code review
 - not yet
@@ -64,6 +68,10 @@ in this iteration we will focus on User and Admin , Student , Teacher CRC Cards 
 
 ## Testing
 Scenario for testing.
+ - US17 A parent will be able to sign the certificates he was asked to sign.
+    - enter to certificates section.
+    - press on the check box
+    - check if its save on DB. 
  - US18 The administrator will be able to reset the user password.
     - enter to reset passworde section.
     - select user and change his password.
