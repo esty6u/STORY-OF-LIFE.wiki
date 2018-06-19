@@ -27,6 +27,11 @@ Pressing on 'Logout' will move the user to the Login page, and the user will be 
    - " Manage certificates" - Writing and deleting a parent confirmation message
    - " Messages" - Writing and deleting a messages
 
+#### parent- Home Page :
+When the parent logs on to the home page, He'll see nav-bar With the options:
+- "Approvals" - (Certificates to sign) - Viewing messages and clicking the check box confirms or not confirms
+- "Messages" - Viewing messages
+
 
 
 
