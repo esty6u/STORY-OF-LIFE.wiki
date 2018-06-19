@@ -6,23 +6,33 @@ This app is here to let the parents/teachers get information about student's  pr
 
 Mobile users need to download the application. This is a web application and nothing need to be installed.
 
-## How to work with the app?
-#### Sign-up:
-Individual Sign-up is not possible. Only the administrator can add or remove users.
-#### Sign-in:
-Every user get his password and user name from the administrator. Fill user name and password and press on the 'Login' button.
-#### Forgot Password:
-Every user can restore his password if needed. Press on 'Forgot Password' button. In the next screen just fill you email address and press on the 'Send' button. The password will be send to the user email that noted in the organization database.
-#### Logout:
-Pressing on 'Logout' will move the user to the Login page, and the user will be need to login in the next entrance.
-
-
 ## Users
 There are 4 types of users in the systems , each one has diffrent access and clearance.
 * Administrator
 * Students
 * Teachers
 * Parents
+
+## How to work with the app?
+#### Sign-up:
+Individual Sign-up is not possible. Only the administrator can add or remove users.
+#### Sign-in:
+Every user get his password and user name from the administrator.Fill user name and password and press on the 'Login' button. Password must contain at least 6 letters 
+#### Logout:
+Pressing on 'Logout' will move the user to the Login page, and the user will be need to login in the next entrance.
+#### Administrator - Home Page :
+- When the administrator logs on to the home page, he or she will enter to "New user" fill-in form.
+- The administrator has the option to enter the "home page of the administrator" by pressing the button in the shape of house. He'll see nav-bar With the options: 
+   - "User Management" - List all existing users in the system and their data. There is also the option of deleting users 
+   - " Manage certificates" - Writing and deleting a parent confirmation message
+   - " Messages" - Writing and deleting a messages
+
+
+
+
+
+
+
 
 ***
 #### Technical Support and Bugs:
