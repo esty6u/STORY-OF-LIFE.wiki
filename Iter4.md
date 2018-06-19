@@ -3,17 +3,16 @@ we will put relevent to this user stories:
 - US17 A parent will be able to sign the certificates he was asked to sign.
 - US18 The administrator will be able to reset the user password.
 - US19 A teacher will be able to enter the gallery and view pictures.
-- US20 A parent will be able to enter the gallery and view pictures.
-- US21 A student will be able to enter the gallery and view pictures.
+- US20 A student will be able to enter the gallery and view pictures.
 
 #### Design
-- Administrator, student, teacher, parent gallery page
+- Administrator, student, teacher gallery page
 - parent - sign about the certificates he was asked to sign
 
 #### Functionalty
 - administrator will be able to reset the user password
 - teacher - upload pictures to the gallery
-- teacher, parent , student- view pictures from the gallery 
+- teacher, student- view pictures from the gallery 
 - Parent certification system.   
 
 ## Team Roles
@@ -76,7 +75,7 @@ Scenario for testing.
     - enter to reset passworde section.
     - select user and change his password.
     - check if DB is update
- - US19, US20, US21 - The teacher/parent/student will able to enter the gallery and view pictures
+ - US19, US20 - The teacher/pstudent will able to enter the gallery and view pictures
     - enter to gallery section.
     - check if the pictures exist. 
 
