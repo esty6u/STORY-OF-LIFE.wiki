@@ -28,8 +28,7 @@ In this iteration we begin to build the infrastructure of our application develo
 * **US17** A parent will be able to sign the certificates he was asked to sign.
 * **US18** The administrator will be able to reset the user password.
 * **US19** A teacher will be able to enter the gallery and view pictures.
-* **US20** A parent will be able to enter the gallery and view pictures.
-* **US21** A student will be able to enter the gallery and view pictures.
+* **US20** A student will be able to enter the gallery and view pictures.
 ## Team Roles
 * [Yaki](https://github.com/yakimartin) - The representative of the team who always in contact with the organization.
    to.
