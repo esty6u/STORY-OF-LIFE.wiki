@@ -62,7 +62,7 @@ in this iteration we will focus on User and Admin , Student , Teacher CRC Cards 
 - Create the functionality of building the sign on the certificates board.
 
 ## Code review
-- not yet
+During Iteration 4 we encountered a number of problems in: delete user to the db, Extract information from the DB to build schedule and more. .
 
 
 ## Testing
