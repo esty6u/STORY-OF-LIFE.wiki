@@ -36,14 +36,20 @@ When the parent logs on to the home page, He'll see nav-bar With the options:
 - "uploading files" - Uploading photos to a gallery
 - "Write messages" - Writing and deleting a messages
 - "Writing certificates" - Writing and deleting a parent confirmation message
-- "View signed certificates" - Viewing message status
+- "View signed certificates" - Viewing messages status
 - "Uploading a personal program" - Uploading a customized time system for each student
 
-
-
-
-
-
+#### student- Home Page :
+- "Who am I" :
+   - Select professions from the list of Courses
+   - Select a sentence from the list of sentences
+   - Strength selection
+   - View the questionnaire results
+- "Personal Plan" - Viewing Schedule
+- "Assessment and measurement" -
+- "Important stations" - 
+- "The story of the life of the semester" - 
+- "Messages" - Viewing messages
 
 ***
 #### Technical Support and Bugs:
