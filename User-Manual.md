@@ -32,6 +32,12 @@ When the parent logs on to the home page, He'll see nav-bar With the options:
 - "Approvals" - (Certificates to sign) - Viewing messages and clicking the check box confirms or not confirms
 - "Messages" - Viewing messages
 
+#### techer- Home Page :
+- "uploading files" - Uploading photos to a gallery
+- "Write messages" - Writing and deleting a messages
+- "Writing certificates" - Writing and deleting a parent confirmation message
+- "View signed certificates" - Viewing message status
+- "Uploading a personal program" - Uploading a customized time system for each student
 
 
 
