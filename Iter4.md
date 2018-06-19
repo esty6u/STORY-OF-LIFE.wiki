@@ -39,7 +39,7 @@ we will put relevent to this user stories:
 ![mid](https://image.ibb.co/jojAFJ/39.png)
 
 - after:
--- not yet
+![after](https://image.ibb.co/mff22y/40.png)
 
 ## Documantion
 - [itr 3](https://github.com/esty6u/STORY-OF-LIFE/wiki/iter3)
